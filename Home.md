@@ -1,7 +1,10 @@
 Welkom
+### Navigatie
 
-[1. Week 1](https://github.com/Jesse-Kramer/server-side-rendering-server-side-website/wiki/1.-Week-1)
+1. [Week 1](https://github.com/Jesse-Kramer/server-side-rendering-server-side-website/wiki/1.-Week-1)  
+2. [Week 2](https://github.com/Jesse-Kramer/server-side-rendering-server-side-website/wiki/2.-Week-2)  
 
+### DoD's
 - [x] Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
 - [ ] Je website is online gepubliceerd
 - [x] Je hebt je proces bijgehouden in de Wiki
